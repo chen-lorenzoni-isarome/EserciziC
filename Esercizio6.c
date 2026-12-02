@@ -12,7 +12,6 @@ int main(void) {
     somma=0;
     media=0;
 
-
     do{
         printf("inserisci il N di giorni da analizzare (compreso tra 1 e 30):");
         scanf("%d",&Ngiorni);
@@ -28,7 +27,6 @@ int main(void) {
     tem_superata=[i];
 
     for (i=0;i<Ngiorni;i++) {
-
 
         do{
             printf("inserisci la temparatura del giorno (compreso tra -20 e 45):");
