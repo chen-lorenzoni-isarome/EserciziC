@@ -12,9 +12,6 @@ int main(void) {
     somma=0;
     media=0;
 
-
-
-    
     do{
         printf("inserisci il N di giorni da analizzare (compreso tra 1 e 30):");
         scanf("%d",&Ngiorni);
