@@ -10,7 +10,7 @@ int main() {
         salvadanaio=salvadanaio+euro;
     }
     printf("nel salvadanaio ci sono %d euro",salvadanaio);
-
+//ciao mondo
 
 
 
